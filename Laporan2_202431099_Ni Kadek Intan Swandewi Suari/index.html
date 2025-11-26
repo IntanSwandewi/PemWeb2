@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Pencemaran Lingkungan - Kadek Intan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="rapi">
+    <header>
+        <h1>Ni Kadek Intan Swandewi Suari</h1>
+        <p>NIM: 20243099</p>
+    </header>
+
+    <main>
+        <section id="pengantar">
+            <h2>🌍 Pencemaran Lingkungan: Penjelasan Umum</h2>
+            <p>Pencemaran lingkungan adalah masuknya atau dimasukkannya makhluk hidup, zat, energi, dan atau komponen lain ke dalam lingkungan oleh kegiatan manusia sehingga kualitas lingkungan turun sampai ke tingkat tertentu yang menyebabkan lingkungan menjadi kurang atau tidak dapat berfungsi lagi sesuai dengan peruntukannya...</p>
+        </section>
+
+        <section id="masalah-pencemaran">
+            <h2>7 Masalah Pencemaran Lingkungan Utama</h2>
+            
+            <h3 onclick="togglePenjelasan('pencemaran-air')">1. Pencemaran Air 💧</h3>
+            <p id="pencemaran-air" class="penjelasan">Pencemaran air terjadi ketika zat-zat berbahaya seperti limbah industri, deterjen, atau pestisida masuk ke badan air, merusak ekosistem akuatik dan membahayakan kesehatan manusia...</p>
+
+            <h3 onclick="togglePenjelasan('pencemaran-udara')">2. Pencemaran Udara 💨</h3>
+            <p id="pencemaran-udara" class="penjelasan">Pencemaran udara disebabkan oleh emisi gas buang kendaraan, asap pabrik, dan pembakaran biomassa yang melepaskan partikel dan gas beracun ke atmosfer, menyebabkan masalah pernapasan dan perubahan iklim...</p>
+            
+            <h3 onclick="togglePenjelasan('pencemaran-tanah')">3. Pencemaran Tanah 🌱</h3>
+            <p id="pencemaran-tanah" class="penjelasan">Pencemaran tanah terjadi akibat penggunaan pupuk kimia dan pestisida berlebihan, pembuangan sampah ilegal, dan kebocoran limbah industri yang merusak struktur tanah dan kesuburan, serta mencemari air tanah...</p>
+
+            <h3 onclick="togglePenjelasan('pencemaran-suara')">4. Pencemaran Suara 📢</h3>
+            <p id="pencemaran-suara" class="penjelasan">Pencemaran suara adalah kebisingan berlebihan yang mengganggu kenyamanan dan kesehatan, seringkali berasal dari lalu lintas padat, konstruksi, atau mesin-mesin industri besar...</p>
+
+            <h3 onclick="togglePenjelasan('pencemaran-cahaya')">5. Pencemaran Cahaya ✨</h3>
+            <p id="pencemaran-cahaya" class="penjelasan">Pencemaran cahaya adalah penggunaan cahaya buatan yang berlebihan dan tidak tepat pada malam hari, mengganggu siklus tidur makhluk hidup (termasuk manusia) dan menghalangi pengamatan astronomi...</p>
+            
+            <h3 onclick="togglePenjelasan('pencemaran-plastik')">6. Pencemaran Plastik 🛍️</h3>
+            <p id="pencemaran-plastik" class="penjelasan">Pencemaran plastik disebabkan oleh akumulasi limbah plastik yang sulit terurai di lingkungan. Ini menjadi masalah besar di lautan dan daratan, mengancam kehidupan laut dan menyebarkan mikroplastik ke rantai makanan...</p>
+            
+            <h3 onclick="togglePenjelasan('pencemaran-panas')">7. Pencemaran Panas 🔥</h3>
+            <p id="pencemaran-panas" class="penjelasan">Pencemaran panas adalah pelepasan air atau udara panas ke lingkungan (biasanya dari pembangkit listrik atau pabrik) yang dapat mengubah suhu alami badan air atau udara di sekitarnya, mengancam spesies yang sensitif terhadap suhu...</p>
+        </section>
+
+        <div class="tombol-aksi">
+            <button onclick="ubahModeTampilan()">Ubah Mode Tampilan (Rapi/Berantakan)</button>
+            <button onclick="window.location.href='gambar.html'">Tampilkan Gambar</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Tugas Pemrograman Web D</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

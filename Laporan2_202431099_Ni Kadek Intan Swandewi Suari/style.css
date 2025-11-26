@@ -1,0 +1,193 @@
+/* 1. VARIABEL WARNA (UNGU DOMINAN) */
+:root {
+    /* Tema UNGU - Praktikan PEREMPUAN NIM GANJIL */
+    --warna-utama: #6A05A6; /* Ungu Gelap */
+    --warna-sekunder: #9932CC; /* Ungu Sedang (Medium Orchid) */
+    --warna-latar-rapi: #E6E6FA; /* Lavender Blus (Bukan Putih/Hitam) */
+    --warna-teks: #000000; /* Hitam untuk teks utama */
+    --warna-latar-header: #B388FF; /* Ungu Muda */
+    --warna-latar-card: #D8BFD8; /* Ungu Thistle */
+}
+
+/* 2. STYLING DASAR UNTUK KEDUA MODE (Rapi & Berantakan) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    color: var(--warna-teks);
+    line-height: 1.6;
+    padding-bottom: 50px; /* Ruang untuk footer */
+}
+
+header {
+    background-color: var(--warna-latar-header);
+    color: #FFFFFF;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Styling Judul yang dapat diklik */
+h3 {
+    cursor: pointer;
+    color: var(--warna-utama);
+    margin-top: 15px;
+    padding: 5px;
+    border-bottom: 1px dashed var(--warna-sekunder);
+    transition: background-color 0.3s;
+}
+
+h3:hover {
+    background-color: rgba(106, 5, 166, 0.1);
+}
+
+.penjelasan {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid var(--warna-sekunder);
+}
+
+/* Tombol */
+.tombol-aksi {
+    text-align: center;
+    margin: 30px 0;
+}
+
+button {
+    background-color: var(--warna-utama);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: var(--warna-sekunder);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: var(--warna-latar-header);
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* 3. MODE TAMPILAN (RAPI vs BERANTAKAN) */
+
+/* --- MODE RAPI (Default dan untuk gambar.html) --- */
+.rapi {
+    background-color: var(--warna-latar-rapi); /* Lavender Blus */
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- MODE BERANTAKAN --- */
+.berantakan {
+    /* Perpaduan warna dan kontras yang buruk */
+    background-color: #FFD700; /* Kuning Emas */
+    color: #008080; /* Teal/Biru Kehijauan */
+    font-family: 'Comic Sans MS', cursive;
+    line-height: 2.5; /* Spasi terlalu lebar */
+    font-style: italic;
+    text-align: justify;
+    font-size: 22px;
+}
+
+.berantakan header {
+    background-color: #FF1493; /* Pink Gelap */
+    color: #00FFFF; /* Sian Terang */
+    border: 5px dotted #008000;
+}
+
+.berantakan h1, .berantakan h2 {
+    text-decoration: underline wavy #FF4500;
+}
+
+.berantakan h3 {
+    color: #8B0000; /* Merah Tua */
+    background-color: #FFFFE0; /* Kuning Pucat (Kontras buruk) */
+    border: 3px double #DAA520;
+    margin-left: 50px;
+    padding: 15px;
+}
+
+.berantakan button {
+    background-color: #FFA500; /* Oranye */
+    color: #FF00FF; /* Magenta */
+    border: 5px solid #00FF00;
+    border-radius: 0;
+    box-shadow: 10px 10px 0px #000000;
+}
+
+/* 4. STYLING GALERI GAMBAR (gambar.html) - HANYA MODE RAPI */
+
+#galeri-gambar {
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--warna-latar-card);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card h3 {
+    background-color: var(--warna-sekunder);
+    color: white;
+    margin: 0;
+    padding: 10px;
+    cursor: default;
+    border-bottom: none;
+}
+
+.card p {
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* 5. RESPONSIVE WEB DESIGN (RWD) untuk gambar.html */
+
+/* 1. Mobile (≤600px): 1 kolom */
+/* Default grid sudah 1 kolom */
+/* 2. Tablet (600–992px): 2 kolom */
+@media (min-width: 600px) {
+    #galeri-gambar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 3. Desktop (≥992px): 3 kolom */
+@media (min-width: 992px) {
+    #galeri-gambar {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
